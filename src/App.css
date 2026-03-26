@@ -1,0 +1,52 @@
+/* Reset basic */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #9daffc, #84e1fd);
+}
+
+/* Container utama */
+.app-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.app-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* List */
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+/* Item */
+.todo-item {
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: #f5f6fa;
+}
+
+/* Hover effect */
+.todo-item:hover {
+  transform: scale(1.02);
+  background: #eaeaff;
+}
+
+/* Completed */
+.completed {
+  text-decoration: line-through;
+  color: #999;
+  background: #dcdde1;
+}
