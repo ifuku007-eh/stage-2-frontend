@@ -1,0 +1,25 @@
+.card {
+  width: 150px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.card img {
+  width: 100%;
+}
+
+.btn {
+  padding: 6px;
+  border: none;
+  border-radius: 5px;
+  background: blue;
+  color: white;
+  cursor: pointer;
+}
+
+.btn.added {
+  background: rgb(247, 28, 28);
+}

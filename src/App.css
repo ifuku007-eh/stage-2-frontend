@@ -1,0 +1,51 @@
+/* Background aqua */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: aqua;
+}
+
+/* Container utama */
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+}
+
+/* Cart counter */
+.cart {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Produk container */
+.product-container {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Tombol beli */
+.buy-button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background-color: orange;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Notifikasi */
+.message {
+  text-align: center;
+  color: green;
+}
