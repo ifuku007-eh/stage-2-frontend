@@ -1,7 +1,18 @@
-import { Navigate } from "react-router-dom";
-import { useAuth } from "../context/AuthContext";
+import { Navigate, useLocation } from "react-router-dom"
+import { useAuth } from "../context/AuthContext"
+import { ReactNode } from "react"
 
-export default function PrivateRoute({ children }: any) {
-  const { token } = useAuth();
-  return token ? children : <Navigate to="/login" />;
+export default function PrivateRoute({
+  children,
+}: {
+  children: ReactNode
+}) {
+  const { user } = useAuth()
+  const location = useLocation()
+
+  if (!user) {
+    return <Navigate to="/login" state={{ from: location }} replace />
+  }
+
+  return children
 }

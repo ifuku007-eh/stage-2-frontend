@@ -1,31 +1,17 @@
-import { useEffect, useState } from "react";
-import api from "../lib/axios";
-import { useAuth } from "../context/AuthContext";
-import { Button } from "@/components/ui/button";
+import { useAuth } from "../context/AuthContext"
 
 export default function Dashboard() {
-  const { token, logout } = useAuth();
-  const [data, setData] = useState<any>(null);
-
-  useEffect(() => {
-    api
-      .get("/products/private", {
-        headers: {
-          Authorization: `Bearer ${token}`,
-        },
-      })
-      .then((res) => setData(res.data));
-  }, []);
+  const { user } = useAuth()
 
   return (
-    <div className="p-6 space-y-4">
-      <Button variant="destructive" onClick={logout}>
-        Logout
-      </Button>
+    <div className="min-h-screen flex flex-col items-center justify-center bg-gray-100">
+      <h1 className="text-3xl font-bold mb-4">
+        Welcome, {user}
+      </h1>
 
-      <pre className="bg-gray-100 p-4 rounded">
-        {JSON.stringify(data, null, 2)}
-      </pre>
+      <p className="text-gray-600">
+        Ini halaman dashboard private 🔒
+      </p>
     </div>
-  );
+  )
 }
